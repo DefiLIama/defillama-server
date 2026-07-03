@@ -20,6 +20,7 @@ import { addToDBWritesList } from "../utils/database";
 import mooBvmAdapter from "./mooBvmEth";
 import defiChainAdapter from "./defichain";
 import velgAdapter from "./velgd";
+import anubisAdapter from "./anubis";
 export { glp };
 
 export const shlb = shlb_;
@@ -299,4 +300,8 @@ export async function mooBvm(timestamp: number = 0) {
 export async function velgd(timestamp: number = 0) {
   console.log("starting velgd");
   return velgAdapter(timestamp);
+}
+
+export async function anubis(timestamp: number = 0) {
+  return anubisAdapter(timestamp);
 }

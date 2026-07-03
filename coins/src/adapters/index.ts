@@ -144,6 +144,7 @@ export default {
   mooBvm: require("./other"),
   mux: require("./yield/mux"),
   velgd: require("./other"),
+  anubis: require("./other"),
   maverick: require("./markets/maverick"),
   steer: require("./markets/steer"),
   wstmtrg: require("./yield/wstmtrg"),
