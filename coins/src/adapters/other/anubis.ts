@@ -79,6 +79,14 @@ const tokens = [
     quote: "0xdfb6a28bc6dc51fed17c27c880f2c66cdd040a3e",
     confidence: 0.6,
   },
+  {
+    symbol: "AUG",
+    token: "0x5df8fd82020d7e128f4006bf91465987b1dea57f",
+    decimals: 18,
+    pair: "0x1c208b7b3b9cc435b490ca07c51a80e10dbb68a5",
+    quote: "0xdfb6a28bc6dc51fed17c27c880f2c66cdd040a3e",
+    confidence: 0.55,
+  },
 ];
 
 type PairData = {
